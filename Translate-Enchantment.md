@@ -7,3 +7,5 @@ localeManager.sendMessage(p, "Enchant <enchantment> I and <enchantment> III", en
 ```
 
 Note that levels do not automatically appear in the message at this time, but this may be added in a future release.
+
+To translate an item with enchantments, see https://github.com/PikaMug/LocaleLib/wiki/Translate-Item-(Material)#with-enchantments
