@@ -23,6 +23,8 @@ if (localeManager.isBelow113()) {
 
 Note the durability value of '1' for older versions of Minecraft, rather than '0' for newer ones.
 
+### With Enchantments
+
 For an item with enchantments, like "A Diamond Sword with Impaling V", try this:
 ```java
 Map<Enchantment, Integer> ench = new LinkedHashMap<Enchantment, Integer>();
