@@ -34,7 +34,6 @@ public void onEnable() {
 If you are shading LocaleLib into your resource (taking the license into account), you may instantiate LocaleManager directly as necessary:
 ```java
 private LocaleManager localeManager = new LocaleManager();
-}
 ```
 
 Lastly, you'll want to get your Player and decide which message command to use (here's an example):
