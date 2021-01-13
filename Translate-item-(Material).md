@@ -1,4 +1,4 @@
-To send the message "I make Dirt look good", do the following:
+To send the message "I make Dirt look good", do the following where `p` is the Player:
 ```java
 localeManager.sendMessage(p, "I make " + ChatColor.GREEN + "<item>" + ChatColor.RESET + " look good",
     Material.DIRT, (short) 0, null);
