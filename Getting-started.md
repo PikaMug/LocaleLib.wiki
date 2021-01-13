@@ -11,7 +11,7 @@ To use this library, either add the LocaleLib jar to your Java build path or add
 <dependency>
     <groupId>com.github.PikaMug</groupId>
     <artifactId>LocaleLib</artifactId>
-    <version>1.6</version>
+    <version>1.7</version>
 </dependency>
 ```
 
