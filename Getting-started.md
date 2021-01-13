@@ -20,18 +20,26 @@ Then, add LocaleLib as a dependency (or soft-dependency, if you can live without
 depend: [LocaleLib]
 ```
 
-Next, you'll need a reference to LocaleManager. Just add the following in your onEnable() method:
+Next, you'll need a reference to LocaleManager. If you intend to bundle or require LocaleLib be downloaded alongside your plugin, add the following in your onEnable() method:
 ```java
 private LocaleManager localeManager;
 
 @Override
 public void onEnable() {
    LocaleLib localeLib = (LocaleLib) getServer().getPluginManager().getPlugin("LocaleLib");
-   localeManager = LocaleLib.getLocaleManager();
+   if (localeLib != null) { localeManager = localeLib.getLocaleManager(); }
 }
 ```
 
-Lastly, you'll want to decide which message command to use (but first, get your player - here's one way to do it):
+If you are shading LocaleLib into your resource (taking the license into account), you may instantiate LocaleManager directly as necessary:
+```java
+private LocaleManager localeManager = new LocaleManager();
+}
+```
+
+Lastly, you'll want to get your Player and decide which message command to use (here's an example):
 ```java
 org.bukkit.entity.Player p = Bukkit.getPlayer("PikaMug");
+localeManager.sendMessage(p, "I make " + ChatColor.GREEN + "<item>" + ChatColor.RESET + " look good",
+    Material.DIRT, (short) 0, null);
 ```
