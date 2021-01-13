@@ -1,4 +1,4 @@
-To send the message "Pig is best mob?" use:
+To send the message "Pig is best mob?" use (`p` is the Player):
 ```java
 localeManager.sendMessage(p, "<mob> is best mob?", EntityType.PIG, null);
 ```
