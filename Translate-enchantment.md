@@ -1,4 +1,4 @@
-To send the message "Enchant Silk Touch I and Luck III" use:
+To send the message "Enchant Silk Touch I and Luck III" use (`p` is the Player):
 ```java
 Map<Enchantment, Integer> enchs = new LinkedHashMap<Enchantment, Integer>();
     enchs.put(Enchantment.SILK_TOUCH, 1);
