@@ -1,5 +1,5 @@
 To use this library, either add the LocaleLib jar to your Java build path or as a Maven dependency via Jitpack:
-```
+```xml
 <repositories>
     <repository>
         <id>jitpack.io</id>
@@ -7,7 +7,7 @@ To use this library, either add the LocaleLib jar to your Java build path or as 
     </repository>
 </repositories>
 ```
-```
+```xml
 <dependency>
     <groupId>com.github.PikaMug</groupId>
     <artifactId>LocaleLib</artifactId>
