@@ -12,7 +12,7 @@ In English (US), this will appear as...
 
 ![I make Tierra look good](https://i.imgur.com/Ue2PuvT.png)
 
-Let's say you want Podzol instead of Dirt. On Minecraft 1.13 or above, do this:
+Let's say you want Podzol instead of Dirt. Give this a try:
 ```java
 if (localeManager.isBelow113()) {
     localeManager.sendMessage(p, "I make <item> look good", Material.DIRT, (short) 1, null);
