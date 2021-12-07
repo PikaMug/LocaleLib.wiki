@@ -29,5 +29,5 @@ For an item with enchantments, like "A Diamond Sword with Impaling V", try this:
 ```java
 Map<Enchantment, Integer> ench = new LinkedHashMap<Enchantment, Integer>();
         ench.put(Enchantment.IMPALING, 5);
-        localeManager.sendMessage(p, "A <item> with <enchantment> <level>", Material.DIAMOND_SWORD, (short) 0, ench);
+localeManager.sendMessage(p, "A <item> with <enchantment> <level>", Material.DIAMOND_SWORD, (short) 0, ench);
 ```
