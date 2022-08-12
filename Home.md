@@ -15,6 +15,7 @@ graph LR;
     B{Support<br>Minecraft<br>1.7.x?}-->|No|C;
     B-->|Yes|D(Use LocaleLib);
     style D fill:#D5E8D4,stroke:#82B366,stroke-width:4px,color:#000
+    click D "https://github.com/PikaMug/LocaleLib/wiki/Getting-started" "Get started!"
     C{Run on<br>CraftBukkit<br>servers?}-->|No|E;
     C-->|Yes|D;
     E{Run on<br>Spigot<br>servers?}-->|No|Z;
@@ -27,4 +28,5 @@ graph LR;
     H-->|Yes|D;
     Z(Use methods<br>available to<br>Paper servers)
     style Z fill:#F8CECC,stroke:#B85450,stroke-width:4px,color:#000
+    click Z "https://github.com/PikaMug/LocaleLib/wiki/Retrieve-object-names#why-is-this-important" "Learn more"
 ```
