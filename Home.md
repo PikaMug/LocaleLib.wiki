@@ -28,5 +28,5 @@ graph LR;
     H-->|Yes|D;
     Z(Use methods<br>available to<br>Paper servers)
     style Z fill:#F8CECC,stroke:#B85450,stroke-width:4px,color:#000
-    click Z "https://github.com/PikaMug/LocaleLib/wiki/Retrieve-object-names#why-is-this-important" "Learn more"
+    click Z "https://github.com/PikaMug/LocaleLib/wiki/Retrieve-object-names#why-not-just-use-paper" "Learn more"
 ```
