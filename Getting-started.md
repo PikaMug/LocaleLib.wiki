@@ -1,17 +1,17 @@
-To use this library, either add the LocaleLib jar to your Java build path or as a Maven dependency via Jitpack:
+To use this library, either add the LocaleLib jar to your Java build path or as a Maven dependency CodeMC (older versions used Jitpack):
 ```xml
 <repositories>
     <repository>
-        <id>jitpack.io</id>
-        <url>https://jitpack.io</url>
+        <id>codemc-repo</id>
+        <url>https://repo.codemc.io/repository/maven-public/</url>
     </repository>
 </repositories>
 ```
 ```xml
 <dependency>
-    <groupId>com.github.PikaMug</groupId>
+    <groupId>me.pikamug.localelib</groupId>
     <artifactId>LocaleLib</artifactId>
-    <version>-SNAPSHOT</version>
+    <version>4.0.0</version>
 </dependency>
 ```
 
