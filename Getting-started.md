@@ -1,4 +1,4 @@
-To use this library, either add the LocaleLib jar to your Java build path or as a Maven dependency CodeMC (older versions used Jitpack):
+To use this library, either add the LocaleLib jar to your Java build path or as a Maven dependency via CodeMC:
 ```xml
 <repositories>
     <repository>
